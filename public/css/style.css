@@ -1766,3 +1766,19 @@ body.intro-open { overflow: hidden; }
 .ad-slot .ad-viewport:active{animation-play-state:paused}
 :root[data-fx="off"] .ad-slot .ad-viewport{animation:none}
 @media (prefers-reduced-motion:reduce){.ad-slot .ad-viewport{animation:none}}
+
+/* Halaman Alur CPNS 2026 */
+.alur { max-width: 860px; margin: 0 auto; padding: 24px 16px 60px; }
+.alur-head h1 { margin: 4px 0 8px; font-size: clamp(26px, 4vw, 36px); }
+.alur-head .eyebrow { margin: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; opacity: .8; }
+.alur-links { display: flex; gap: 10px; flex-wrap: wrap; margin: 14px 0 22px; }
+.alur-steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; counter-reset: none; }
+.alur-step { display: flex; gap: 16px; align-items: flex-start; padding: 18px; }
+.alur-num { flex: 0 0 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: var(--accent, #6366f1); color: #fff; }
+.alur-body h2 { font-size: 18px; margin: 0 0 4px; }
+.alur-where { margin: 0 0 8px; font-size: 13px; opacity: .8; }
+.alur-body ul, .alur-tips ul { margin: 0; padding-left: 20px; line-height: 1.6; }
+.alur-tips { margin-top: 18px; padding: 18px; }
+.alur-tips h2 { font-size: 18px; margin: 0 0 8px; }
+.alur-foot { font-size: 12px; margin: 12px 0 0; }
+@media (max-width: 560px) { .alur-step { flex-direction: column; } }

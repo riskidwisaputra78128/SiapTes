@@ -6,6 +6,7 @@ import { initBackground } from './three-bg.js';
 import { renderSetup, renderQuiz, renderResult, practice } from './practice.js';
 import { renderStats, renderLeaderboard } from './stats.js';
 import { renderTech } from './tech.js';
+import { renderAlur } from './alur.js';
 import { renderMateri, getMaterials } from './materi.js';
 import { renderDuel } from './duel.js';
 import { renderPsikotes } from './psikotes.js';
@@ -35,6 +36,7 @@ const NAV = [
   { href: '#/kantor', key: 'kantor', label: 'Kantor', ico: icons.building, desktopOnly: true },
   { href: '#/evaluasi', key: 'evaluasi', label: 'Evaluasi', ico: icons.chart },
   { href: '#/peringkat', key: 'peringkat', label: 'Peringkat', ico: icons.trophy, desktopOnly: true },
+  { href: '#/alur', key: 'alur', label: 'Alur CPNS', ico: icons.book, desktopOnly: true },
   { href: '#/teknologi', key: 'teknologi', label: 'Teknologi', ico: icons.chip, desktopOnly: true },
   { href: '#/profil', key: 'profil', label: 'Profil', ico: icons.user },
 ];
@@ -65,7 +67,7 @@ async function route() {
   const [path, qs] = location.hash.replace(/^#\/?/, '').split('?');
   const params = new URLSearchParams(qs || '');
   const authed = session.loggedIn || session.guest;
-  const pub = path === 'teknologi' || path in LEGAL;
+  const pub = path === 'teknologi' || path === 'alur' || path in LEGAL;
   if (!authed && path !== 'login' && !pub) { location.hash = '#/login'; return; }
   if (session.loggedIn && path === 'login') { location.hash = '#/'; return; }
   window.scrollTo(0, 0);
@@ -92,6 +94,7 @@ async function route() {
       case 'peringkat': await renderLeaderboard(app); break;
       case 'profil': renderProfile(); break;
       case 'teknologi': renderTech(app); break;
+      case 'alur': renderAlur(app); break;
       case 'syarat': case 'privasi': case 'refund': await renderLegal(app, path); break;
       case 'materi': await renderMateri(app, params); break;
       case 'duel': await renderDuel(app, params); break;
