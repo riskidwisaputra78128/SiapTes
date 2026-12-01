@@ -391,6 +391,9 @@ async function renderHome() {
   ${canKantor() ? `<section class="section"><a class="glass card row tilt office-card" href="#/kantor" style="gap:14px"><span style="font-size:34px">🏢</span>
     <div style="flex:1"><b>Kantor Live SiapLolos</b><div class="dim">Lihat kantor 3D: siapa yang sedang latihan, duel, membaca, atau rehat ngopi</div></div><span class="grad-text" style="font-weight:800">Masuk →</span></a></section>` : ''}
 
+  <section class="section"><a class="glass card row tilt" href="#/alur" style="gap:14px"><span style="font-size:30px">🧭</span>
+    <div style="flex:1"><b>Alur CPNS 2026</b><div class="dim">Panduan langkah demi langkah: buat akun SSCASN, login MFA, pilih formasi, unggah dokumen, sampai kartu ujian</div></div><span class="grad-text" style="font-weight:800">→</span></a></section>
+
   <section class="section"><a class="glass card row tilt" href="#/teknologi" style="gap:14px"><span style="font-size:30px">⚙️</span>
     <div style="flex:1"><b>Teknologi di balik SiapLolos</b><div class="dim">Vercel, GitHub, Firebase, Apps Script, Gemini, dan lainnya</div></div><span class="grad-text" style="font-weight:800">→</span></a></section>`;
 
