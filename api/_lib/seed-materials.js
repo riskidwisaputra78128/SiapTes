@@ -1,6 +1,7 @@
 import { EXTRA_MATERIALS } from './seed-materials-extra.js';
 import { SKD2026_MATERIALS } from './seed-materials-skd2026.js';
 import { CPNS1_MATERIALS } from './seed-materials-cpns1.js';
+import { HOTS_MATERIALS } from './seed-materials-hots.js';
 import { INTERACTIVE_PACK } from './seed-materials-interactive.js';
 // Materi Inti (selalu tersedia). Materi harian dari berita dibuat otomatis oleh /api/generate.
 const M = (category, title, summary, sections, keyPoints, glossary, tips) => ({
@@ -143,6 +144,8 @@ CORE_MATERIALS.push(...EXTRA_MATERIALS);
 CORE_MATERIALS.push(...SKD2026_MATERIALS);
 // materi inti CPNS tahap 1 dari PDF bahan belajar (50 materi) → total 83
 CORE_MATERIALS.push(...CPNS1_MATERIALS);
+// materi pendamping bank soal HOTS SKD (5 materi)
+CORE_MATERIALS.push(...HOTS_MATERIALS);
 // semua materi inti dilengkapi paket interaktif: angka penting, alur, kuis, dan Benar/Salah (tidak menimpa yang sudah ada)
 const CORE_UPDATED = Date.UTC(2026, 10, 27, 13, 0);   // 27 Nov 2026 20.00 WIB — pembaruan materi inti terakhir
 for (const m of CORE_MATERIALS) {

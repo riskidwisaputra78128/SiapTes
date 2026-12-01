@@ -1,0 +1,98 @@
+// Materi Inti pendamping Bank Soal HOTS SKD CPNS (5 materi: TWK 4, TIU 1) — diramu dari bagian pembahasan bank HOTS.
+import { sec, gl, st, fl, qz, tf } from './seed-materials-cpns1-twk.js';
+const UPDATED = Date.UTC(2026, 11, 1, 13, 0);
+const SRC = 'Bank Soal & Pembahasan HOTS SKD CPNS';
+const readMin = m => Math.max(3, Math.round((m.summary + m.sections.map(s => s.body).join(' ')).split(/\s+/).length / 180));
+const RAW = [
+  {
+    id: 'core-hots-ideologi', category: 'twk', basis: 'inti',
+    title: 'Pancasila sebagai Ideologi Terbuka & Asal Mula Pancasila',
+    summary: 'Ideologi terbuka berarti nilai dasarnya tetap, sedangkan penjabarannya terbuka terhadap perkembangan zaman. Soal HOTS menguji asal mula Pancasila (bahan, bentuk, tujuan, karya, dan tidak langsung) serta batas keterbukaannya.',
+    sections: sec([
+      ['Ciri ideologi terbuka', 'Suatu ideologi dikatakan terbuka jika nilai dan cita-citanya berasal dari kebudayaan masyarakatnya sendiri, isinya tidak langsung dapat dioperasionalkan karena membutuhkan penjabaran yang mendalam, dan dasar pelaksanaannya berupa musyawarah mufakat, bukan kehendak satu kelompok.'],
+      ['Asal mula Pancasila', 'Asal mula bahan: nilai budaya dan adat bangsa. Asal mula bentuk: rumusan yang disusun dalam sidang-sidang BPUPKI dan PPKI. Asal mula tujuan: cita-cita kemerdekaan dan masyarakat adil makmur. Asal mula karya: pemikiran para pendiri bangsa, khususnya Panitia Sembilan. Asal mula tidak langsung: nilai dalam pandangan hidup masyarakat sebelum negara terbentuk.'],
+      ['Batas keterbukaan', 'Keterbukaan tidak berarti bebas tanpa batas. Batasnya: mencegah paham liberal yang tidak sejalan, melarang ideologi Marxisme, Leninisme, dan Komunisme, melarang pandangan ekstrem yang meresahkan, serta menekankan stabilitas nasional. Penciptaan norma baru harus melalui konsensus, bukan sepihak.'],
+    ]),
+    keyPoints: ['Ideologi terbuka: nilai dasar tetap, penjabaran terbuka', 'Asal mula: bahan, bentuk, tujuan, karya, tidak langsung', 'Norma baru harus melalui konsensus', 'Batas: anti-Marxisme-Leninisme dan ekstremisme'],
+    stats: st([['5', 'asal mula', 'bahan · bentuk · tujuan · karya · tidak langsung', '🧩'], ['1', 'syarat', 'musyawarah mufakat', '🤝'], ['1 Juni', '', 'Hari Lahir Pancasila', '🌅']]),
+    flow: fl([['📖', 'Nilai budaya', 'Asal mula bahan.'], ['🏛️', 'Sidang BPUPKI', 'Asal mula bentuk.'], ['🤝', 'Konsensus', 'Syarat norma baru.']]),
+    glossary: gl([['Ideologi terbuka', 'Ideologi yang nilai dasarnya tetap tetapi penjabarannya dinamis.'], ['Konsensus', 'Kesepakatan bersama.']]),
+    tips: ['"Tidak langsung" = nilai yang sudah hidup sebelum negara; "bentuk" = rumusan sidang.'],
+    quiz: qz([['Nilai yang sudah hidup dalam pandangan hidup masyarakat sebelum negara terbentuk disebut asal mula…', ['Bahan', 'Bentuk', 'Tidak langsung', 'Karya'], 2, 'Asal mula tidak langsung.'], ['Batas keterbukaan Pancasila yang TIDAK benar adalah…', ['Larangan ideologi Marxisme-Leninisme', 'Norma baru tanpa konsensus', 'Mencegah paham liberal', 'Stabilitas nasional'], 1, 'Norma baru harus melalui konsensus.'], ['Ideologi terbuka menuntut nilai dasarnya…', ['Berubah mengikuti zaman', 'Tetap, sementara penjabarannya terbuka', 'Dihapus', 'Diatur UU saja'], 1, 'Nilai dasar tetap, penjabaran dinamis.']]),
+    tf: tf([['Ideologi terbuka berarti nilai dasarnya boleh diganti.', false, 'Nilai dasarnya tetap.'], ['Nilai budaya bangsa termasuk asal mula bahan Pancasila.', true, 'Asal mula bahan.']]),
+    refs: [SRC],
+  },
+  {
+    id: 'core-hots-p4', category: 'twk', basis: 'inti',
+    title: 'P4 & Ekaprasetya Pancakarsa: Pedoman Pengamalan Pancasila',
+    summary: 'P4 ditetapkan melalui TAP MPR II/MPR/1978 pada 22 Maret 1978 dengan 36 butir, lalu diuraikan BP-7 Pusat menjadi 45 butir pada 1994. Pedoman ini dikenal dengan nama Ekaprasetya Pancakarsa.',
+    sections: sec([
+      ['Dasar penetapan', 'Pedoman Penghayatan dan Pengamalan Pancasila terkandung dalam TAP MPR No. II/MPR/1978 tertanggal 22 Maret 1978. Sebelumnya Presiden Soekarno mengeluarkan Instruksi No. 12/1968 tertanggal 13 April 1968 tentang tata urutan pengucapan Pancasila.'],
+      ['Isi dan perkembangan', 'Pada 1978 P4 memuat 36 butir. Pada 1994 BP-7 Pusat menguraikannya kembali menjadi 45 butir agar lebih operasional. Nama resminya Ekaprasetya Pancakarsa (eka: satu, prasetya: janji, panca: lima, karsa: kehendak).'],
+      ['Tujuan', 'Menjadi pedoman bagi setiap warga negara dalam bersikap dan bertingkah laku, sehingga nilai Pancasila tidak hanya dihafal tetapi diamalkan dalam kehidupan sehari-hari.'],
+    ]),
+    keyPoints: ['TAP MPR II/MPR/1978, 22 Maret 1978', '36 butir (1978) menjadi 45 butir (1994)', 'Ekaprasetya Pancakarsa', 'Inpres 12/1968: tata urutan pengucapan'],
+    stats: st([['22 Mar 1978', '', 'penetapan P4', '📜'], ['36 → 45', 'butir', 'perubahan jumlah butir', '🔢'], ['13 Apr 1968', '', 'Inpres 12/1968', '📌']]),
+    flow: fl([['📜', 'TAP MPR 1978', '36 butir.'], ['📘', 'BP-7 1994', '45 butir.'], ['🧭', 'Pengamalan', 'Sikap sehari-hari.']]),
+    glossary: gl([['P4', 'Pedoman Penghayatan dan Pengamalan Pancasila.'], ['BP-7', 'Badan Pembinaan Pendidikan Pancasila.']]),
+    tips: ['Ingat angka 36 untuk 1978 dan 45 untuk 1994.'],
+    quiz: qz([['P4 ditetapkan dengan TAP MPR tanggal…', ['4 Maret 1978', '22 Maret 1978', '13 April 1968', '1 Juni 1945'], 1, 'TAP MPR II/1978, 22 Maret 1978.'], ['Jumlah butir P4 setelah diuraikan BP-7 pada 1994 adalah…', ['36', '40', '45', '50'], 2, '45 butir.'], ['Nama lain P4 adalah…', ['Trisila', 'Ekaprasetya Pancakarsa', 'Pancasila Dasar', 'Tri Dharma'], 1, 'Ekaprasetya Pancakarsa.']]),
+    tf: tf([['P4 awalnya memuat 45 butir pada 1978.', false, 'Awalnya 36 butir.'], ['Inpres 12/1968 mengatur tata urutan pengucapan Pancasila.', true, 'Benar.']]),
+    refs: ['TAP MPR No. II/MPR/1978', 'Instruksi Presiden No. 12 Tahun 1968', SRC],
+  },
+  {
+    id: 'core-hots-proklamasi', category: 'twk', basis: 'inti',
+    title: 'Detik-detik Proklamasi: Rengasdengklok, Lapangan Ikada & Pegangsaan Timur',
+    summary: 'Setelah Jepang menyerah, terjadi kekosongan kekuasaan dan perbedaan pendapat golongan tua dan muda. Peristiwa Rengasdengklok, rencana awal di Lapangan Ikada, dan pembacaan di Pegangsaan Timur 56 adalah inti soal HOTS.',
+    sections: sec([
+      ['Perbedaan golongan', 'Golongan muda menginginkan proklamasi segera tanpa campur tangan Jepang, sedangkan golongan tua ingin melalui PPKI. Perbedaan ini memuncak pada 16 Agustus 1945 ketika Ir. Sukarno dan Moh. Hatta dibawa pemuda ke Rengasdengklok.'],
+      ['Perumusan dan rencana pembacaan', 'Teks proklamasi dirumuskan di rumah Laksamana Maeda. Rencana awal pembacaan di Lapangan Ikada, lalu dipindahkan ke kediaman Soekarno di Jalan Pegangsaan Timur 56 karena situasi keamanan. Proklamasi dibacakan pada 17 Agustus 1945.'],
+      ['Pelaku penting', 'Sayuti Melik mengetik naskah; Latief Hendraningrat dan S. Suhud mengibarkan bendera; Soekarni dan Wikana termasuk golongan muda yang mendesak proklamasi.'],
+    ]),
+    keyPoints: ['16 Agustus 1945: Rengasdengklok', 'Rencana awal: Lapangan Ikada', '17 Agustus 1945: Pegangsaan Timur 56', 'Sayuti Melik: pengetik naskah'],
+    stats: st([['16 Agt', '', 'peristiwa Rengasdengklok', '🚗'], ['17 Agt', '', 'pembacaan proklamasi', '🎙️'], ['56', '', 'Jalan Pegangsaan Timur', '🏠']]),
+    flow: fl([['🚗', '16 Agt', 'Rengasdengklok.'], ['✍️', '16 Agt malam', 'Teks di rumah Maeda.'], ['🎙️', '17 Agt', 'Pembacaan di Pegangsaan Timur 56.']]),
+    glossary: gl([['Golongan muda', 'Pemuda yang mendesak proklamasi segera.'], ['Kekosongan kekuasaan', 'Masa setelah Jepang menyerah dan sebelum Belanda kembali.']]),
+    tips: ['Lapangan Ikada = rencana awal; Pegangsaan Timur = tempat pembacaan.'],
+    quiz: qz([['Ir. Sukarno dan Moh. Hatta diamankan pemuda di…', ['Lapangan Ikada', 'Rengasdengklok', 'Kalijati', 'Surabaya'], 1, 'Rengasdengklok, 16 Agustus 1945.'], ['Naskah proklamasi diketik oleh…', ['Sukarni', 'Wikana', 'Sayuti Melik', 'Achmad Soebardjo'], 2, 'Sayuti Melik.'], ['Proklamasi dibacakan di…', ['Lapangan Ikada', 'Rumah Maeda', 'Pegangsaan Timur 56', 'Rengasdengklok'], 2, 'Jalan Pegangsaan Timur 56.']]),
+    tf: tf([['Rencana awal pembacaan proklamasi di Lapangan Ikada.', true, 'Benar.'], ['Peristiwa Rengasdengklok terjadi setelah 17 Agustus.', false, 'Terjadi 16 Agustus.']]),
+    refs: [SRC],
+  },
+  {
+    id: 'core-hots-diplomasi', category: 'twk', basis: 'inti',
+    title: 'Diplomasi Indonesia: Linggarjati, Renville, Roem-Royen, KMB & KTN',
+    summary: 'Perundingan Indonesia–Belanda berlangsung berulang dengan campur tangan PBB. Urutan dan hasil tiap perundingan, termasuk anggota KTN, sering muncul sebagai soal HOTS.',
+    sections: sec([
+      ['Linggarjati dan KTN', 'Perundingan Linggarjati (1946–1947) menghasilkan pengakuan de facto RI atas Jawa, Sumatra, dan Madura. Dewan Keamanan PBB kemudian membentuk Komite Tiga Negara (KTN) yang beranggotakan Australia (pilihan RI), Belgia (pilihan Belanda), dan Amerika Serikat (pilihan kedua pihak).'],
+      ['Renville dan Roem-Royen', 'Perundingan Renville di atas kapal USS Renville (1948) mempersempit wilayah RI. Roem-Royen (1949) menghasilkan penghentian tembak-menembak dan kembalinya pemerintah RI ke Yogyakarta.'],
+      ['KMB', 'Konferensi Meja Bundar di Den Haag menghasilkan pengakuan kedaulatan kepada RIS. Pengakuan dilakukan pada 27 Desember 1949.'],
+    ]),
+    keyPoints: ['Linggarjati: de facto Jawa, Sumatra, Madura', 'KTN: Australia, Belgia, Amerika Serikat', 'Renville: wilayah RI menyempit', 'KMB: pengakuan kedaulatan 27 Des 1949'],
+    stats: st([['4', 'perundingan', 'utama 1946–1949', '🤝'], ['3', 'anggota', 'KTN', '🇺🇳'], ['27 Des 1949', '', 'pengakuan kedaulatan', '📜']]),
+    flow: fl([['🤝', 'Linggarjati', 'De facto.'], ['🚢', 'Renville', 'Wilayah menyempit.'], ['📝', 'Roem-Royen', 'Kembali ke Yogyakarta.'], ['🏛️', 'KMB', 'Pengakuan kedaulatan.']]),
+    glossary: gl([['De facto', 'Pengakuan berdasarkan kenyataan.'], ['KTN', 'Komite Tiga Negara bentukan PBB.']]),
+    tips: ['Anggota KTN: Australia, Belgia, Amerika Serikat.'],
+    quiz: qz([['Anggota KTN yang dipilih Belanda adalah…', ['Australia', 'Belgia', 'Amerika Serikat', 'Thailand'], 1, 'Belgia.'], ['Pengakuan de facto atas Jawa, Sumatra, dan Madura berasal dari…', ['Renville', 'Linggarjati', 'KMB', 'Roem-Royen'], 1, 'Linggarjati.'], ['Pengakuan kedaulatan kepada RIS terjadi pada…', ['17 Agustus 1945', '27 Desember 1949', '17 Agustus 1950', '7 Mei 1949'], 1, '27 Desember 1949.']]),
+    tf: tf([['Renville memperluas wilayah RI.', false, 'Mempersempit.'], ['Roem-Royen mengembalikan pemerintah RI ke Yogyakarta.', true, 'Benar.']]),
+    refs: [SRC],
+  },
+  {
+    id: 'core-hots-aritsos', category: 'tiu', basis: 'inti',
+    title: 'Aritmetika Sosial: Untung, Diskon, Bunga & Rata-rata Campuran',
+    summary: 'Soal aritmetika sosial menguji perhitungan harga, untung, diskon, bunga tunggal, dan harga rata-rata campuran. Kuncinya: tentukan dasar perhitungan dan satuan yang dipakai.',
+    sections: sec([
+      ['Untung dan diskon', 'Harga jual = harga beli × (1 + persentase untung). Harga akhir setelah diskon = harga awal × (1 − persentase diskon). Contoh: harga beli Rp80.000 untung 25% menjadi Rp100.000; harga Rp250.000 diskon 20% menjadi Rp200.000.'],
+      ['Bunga tunggal', 'Bunga tunggal = pokok × persentase × lama. Total pengembalian = pokok + bunga. Contoh: Rp2.000.000 dengan bunga 10% selama 3 tahun menghasilkan bunga Rp600.000 dan total Rp2.600.000.'],
+      ['Harga rata-rata campuran', 'Harga rata-rata = total harga seluruh bahan dibagi total berat. Contoh: 60 kg Rp12.000/kg dan 40 kg Rp15.000/kg → (720.000 + 600.000) : 100 = Rp13.200/kg.'],
+    ]),
+    keyPoints: ['Jual = beli × (1 + untung%)', 'Diskon: harga × (1 − diskon%)', 'Bunga tunggal: pokok × % × tahun', 'Rata-rata campuran: total harga : total berat'],
+    stats: st([['25%', '', 'untung pada contoh', '📈'], ['600.000', 'rupiah', 'bunga 10% × 3 tahun', '💰'], ['Rp13.200', '', 'harga campuran per kg', '⚖️']]),
+    flow: fl([['💰', 'Harga beli', 'Modal.'], ['📈', 'Untung/diskon', 'Kalikan faktor.'], ['⚖️', 'Campuran', 'Total harga ÷ total berat.']]),
+    glossary: gl([['Bunga tunggal', 'Bunga dihitung dari pokok awal.'], ['Harga rata-rata', 'Total harga dibagi total jumlah.']]),
+    tips: ['Untung dan rugi dihitung dari harga beli, bukan harga jual.'],
+    quiz: qz([['Harga beli Rp80.000 untung 25%. Harga jual…', ['Rp95.000', 'Rp100.000', 'Rp105.000', 'Rp110.000'], 1, '80.000 × 1,25.'], ['Bunga tunggal 10% selama 3 tahun dari Rp2.000.000 adalah…', ['Rp400.000', 'Rp500.000', 'Rp600.000', 'Rp700.000'], 2, '10% × 3 × 2.000.000.'], ['Harga rata-rata 60 kg Rp12.000 dan 40 kg Rp15.000 adalah…', ['Rp13.000', 'Rp13.200', 'Rp13.500', 'Rp14.000'], 1, '1.320.000 : 100.']]),
+    tf: tf([['Diskon 20% berarti harga dikali 0,8.', true, 'Benar.'], ['Bunga tunggal dihitung dari total pengembalian.', false, 'Dari pokok awal.']]),
+    refs: [SRC],
+  },
+];
+export const HOTS_MATERIALS = RAW.map(m => ({ core: true, cpns: 1, ...m, updatedAt: UPDATED, readMin: readMin(m) }));

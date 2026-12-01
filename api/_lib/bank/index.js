@@ -19,6 +19,7 @@ import twk26 from './twk-2026.js';
 import tiu26 from './tiu-2026.js';
 import tkp26 from './tkp-2026.js';
 import { CPNS1 } from './cpns1/index.js';
+import { HOTS } from './hots.js';
 
 const LV = { e: 'easy', n: 'normal', h: 'hard', p: 'prof' };
 const SETS = { twk, tiu, tkp, ojk, bi, bumn, telkom, keuangan, english, isu, psikologi };
@@ -45,3 +46,6 @@ for (const [cat, set] of Object.entries(SKD26)) {
 
 // Paket CPNS tahap 1 (soal original dari bahan belajar SKD kiriman admin)
 BANK.push(...CPNS1);
+// Bank Soal Pembahasan HOTS SKD CPNS (50 soal: TWK 25 + TIU 25)
+for (const [cat, rows] of Object.entries(HOTS)) rows.forEach(([d, question, options, answer, explanation], i) =>
+  BANK.push({ id: `b-${cat}-hots${i + 1}`, type: 'pg', category: cat, difficulty: LV[d] || 'normal', question, options: [...options], answer, explanation, cpns: 1, src: 'HOTS SKD CPNS' }));
