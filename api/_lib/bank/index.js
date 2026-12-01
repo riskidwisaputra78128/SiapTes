@@ -18,6 +18,7 @@ import psikologi from './psikologi.js';
 import twk26 from './twk-2026.js';
 import tiu26 from './tiu-2026.js';
 import tkp26 from './tkp-2026.js';
+import { CPNS1 } from './cpns1/index.js';
 
 const LV = { e: 'easy', n: 'normal', h: 'hard', p: 'prof' };
 const SETS = { twk, tiu, tkp, ojk, bi, bumn, telkom, keuangan, english, isu, psikologi };
@@ -41,3 +42,6 @@ for (const [cat, set] of Object.entries(SKD26)) {
   (set.tkp5 || []).forEach(([d, question, options, explanation], i) =>
     BANK.push({ id: `b-${cat}-k26s${i + 1}`, type: 'pg', category: cat, difficulty: LV[d] || 'normal', question, options: [...options], answer: 0, scores: [5, 4, 3, 2, 1], explanation, skd26: true }));
 }
+
+// Paket CPNS tahap 1 (soal original dari bahan belajar SKD kiriman admin)
+BANK.push(...CPNS1);
